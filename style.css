@@ -1,0 +1,153 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin:0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+body{
+    background: #377579;
+}
+
+
+.container{
+    background-color: #f5f5f5;
+    max-width:800px;
+    margin:60px auto;
+    padding:20px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    border-radius: 15px;
+
+}
+
+header{
+    text-align:center;
+
+}
+header h1{
+    margin-bottom :10px;
+}
+header h3{
+    text-transform:uppercase;
+    font-size:15px;
+    font-weight: 500;
+    
+}
+
+#portrait{
+    width:200px;
+    height:200px;
+    border-radius: 100px;
+    margin:25px auto;
+    border:15px solid deepskyblue;
+}
+
+p,li{
+    font-weight:100;
+    color: rgb(71, 70, 70);
+}
+
+.main{
+    display:flex;
+  flex-wrap: wrap;
+  gap:20px;
+}
+
+.left{
+    flex:1;
+    padding:30px;
+}
+.left p, ul li{
+    line-height:2;
+}
+
+h2{
+    background-color: #00b6c4;
+    padding:15px;
+    color:#fff;
+    margin:30px 0;
+    font-size: 20px;
+    border-radius: 0 50px 50px 0;
+    transition: 0.3s;
+}
+
+.right{
+    flex:1;
+    padding:30px;
+}
+.right p{
+    line-height:3;
+}
+
+.right strong{
+    font-weight: bold;
+}
+
+.left strong{
+    font-weight: bold;
+}
+
+@media (max-width: 992px){
+    .container{
+        max-width:90%;
+    }
+}
+
+@media (max-width: 768px){
+    .main{
+        flex-direction:column;
+    }
+}
+
+@media (max-width: 576px){
+    h1{
+        font-size:22px;
+    }
+}
+
+.objective{
+    color:#555;
+    margin-top:10px;
+}
+
+a:hover{
+    color:#00b6c4;
+    transition: 0.3s;
+}
+
+
+.right p,.right ul{
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 10px;
+   
+}
+
+.left p,.left ul{
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 10px;
+   
+}
+
+.left, .right{
+    transition: 0.3s;
+}
+
+.left p:hover, .right p:hover,.left ul:hover,.right ul:hover{
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+h2:hover{
+     box-shadow: 0 5px 15px rgba(0,0,0,0.20);
+}
+
+ footer p{
+    text-align:center;
+    padding:15px;
+    color:white;
+    margin-top:20px;
+    font-size:14px;
+}
+
